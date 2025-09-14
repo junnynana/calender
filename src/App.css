@@ -1,38 +1,329 @@
-.App {
+.app-wrap {
+	background: #fff;
+	border: 4px solid rgba(0, 0, 0, 0.7);
+	border-radius: 36px;
+  margin-left: 20px;
+	padding: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+	width: 21rem;
+}
+
+.app {
+	display: block;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+
+.brand-name {
+	display: flex;               
+	align-items: center;         
+	gap: 8px;                     
+}
+
+
+.default-icon {
+	display: inline-block;
+	width: 40px;
+	height: 40px;
+	background-image: url('../public/app-icon.png');
+	background-size: cover;
+	background-position: center;
+	border-radius: 50%;
+}
+
+.default-brand__name {
+	align-items: center;
+	margin-left: 0;
+  padding-left: 0;
+  padding-bottom: 0.2rem;
+  font-weight: bold;
+	font-size: 1.2rem;
+}
+
+.user-profile {
+	display: inline-block;
+	margin-left: 115px;
+  padding-top: 5px;
+	padding-left: 12px;
+	width: 35px;
+	height: 45px;
+	background-image: url('../public/calender-profile2.png');
+	background-size: cover;
+	background-position: center;
+	border-radius: 50%;
+}
+
+.downButton-wrap {
+  margin-top: 14px;
+}
+
+.downButton {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.downButton-st {
+  background-color: #eaeaea; 
+  border: none;
+  border-radius: 2px; 
+  position: relative;
+  cursor: pointer;
+  width: 150px;
+  height: 25px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #333333;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.calender-header__area {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-top: 16px;
+  padding: 5px;
+  padding-left: 14px;
 }
 
-.App-link {
-  color: #61dafb;
+.calender-date {
+  font-weight: 600;
+  font-size: 1.1rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.calender-tab__area {
+  margin-left: 8.5rem;
+}
+
+.calender-tab__active {
+  color: rgba(126, 34, 206, 0.9);
+  padding-top: 3px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.calender-tab__active ::after {
+  content: "";               
+  position: absolute;        
+  top: 0;                    
+  right: 0;                  
+  width: 1px;                
+  height: 100%;            
+  background-color: #555555; 
+}
+
+.calender-tab {
+  color: #666666;
+  padding-top: 3px;
+  padding-left: 11px;
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+.calender-tab__area {
+  display: flex;
+}
+
+.calenderCon-st {
+  color: #666666;
+  text-align: center;
+  table-layout: fixed;
+  margin-top: 15px;
+  width: 21rem;
+}
+
+.calenderCon-days {
+  font-size: 0.8rem;
+}
+
+.calenderCon-days {
+  font-weight: 500;
+  font-size: 0.8rem;
+}
+
+.days__end {
+  color: rgba(126, 34, 206, 0.9);
+}
+
+.card-list {
+  padding-left: 28px;
+  width: 17.2rem;
+}
+
+.card-comp {
+  background-color: #4B2E83;
+  border-radius: 20px;
+  margin-top: 32px;
+}
+
+.working-days__txt,
+.working-days__info,
+.start-time__txt,
+.start-info,
+.end-time__txt,
+.end-info {
+  color: #f7f7f7;
+  margin-top: 0;
+  padding-top: 0;
+  font-size: 0.8rem;
+}
+
+.working-days__txt {
+  padding-top: 16px;
+  padding-left: 18px;
+}
+
+.working-days__info {
+  margin-left: 55px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.start-time__txt{
+  padding-left: 18px;
+}
+
+.start-info{
+  margin-left: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.end-time__txt {
+  padding-left: 18px;
+}
+
+.end-info {
+  margin-left: 55px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.card-profile {
+	display: inline-block;
+	margin-left: 195px;
+  padding-top: 5px;
+	padding-left: 12px;
+	width: 20px;
+	height: 25px;
+	background-image: url('../public/card-profile.png');
+	background-size: cover;
+	background-position: center;
+	border-radius: 50%;
+}
+
+.card-comp__dis {
+  background-color: #eaeaea;
+  border-radius: 20px;
+  margin-top: 22px;
+  height: 5.5rem;
+}
+
+.today-schedule {
+  padding-top: 6px;
+  padding-left: 20px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.menu-icon {
+	display: inline-block;
+	margin-top: 8px;
+  margin-left: 210px;
+  padding-top: 5px;
+	padding-left: 12px;
+	width: 40px;
+	height: 20px;
+	background-image: url('../public/menu-icon1.png');
+	background-size: cover;
+	background-position: center;
+	border-radius: 50%;
+}
+
+.fnb-wrap {
+	margin: 0;
+	padding: 0;
+}
+
+.fnb-area {
+	margin: 0;
+	padding: 0;
+}
+
+.fnb-menu__list {
+	display: flex;
+	box-shadow: 0 -4px 6px -2px rgba(0, 0, 0, 0.15);
+	margin-top: 30px;
+  margin-left: 0;
+	padding-left: 5px;
+	width: 21rem;
+	height: 3rem;
+}
+
+.fnb-comp {
+	list-style: none;
+}
+
+.fnb-button {
+	all: unset;
+}
+
+.fnb-comp__icon__home {
+	display: inline-block;
+	text-align: left;
+	margin-top: 10px;
+  margin-left: 10px;
+	padding-top: 0;
+	padding-left: 2px;
+	width: 20px;
+	height: 30px;
+	background-image: url('../public/home1.png');
+	background-size: cover;
+	background-position: center;
+}
+
+.fnb-comp__icon__calender {
+	display: inline-block;
+	margin-top: 10px;
+  margin-left: 42px;
+	padding-top: 0;
+	width: 24px;
+	height: 30px;
+	background-image: url('../public/calender1.png');
+	background-size: cover;
+	background-position: center;
+}
+
+.fnb-comp__icon__plus {
+	display: inline-block;
+  margin-top: 3px;
+  margin-left: 42px;
+	padding-top: 0;
+	width: 50px;
+	height: 45px;
+	background-image: url('../public/plus.png');
+	background-size: cover;
+	background-position: center;
+}
+
+.fnb-comp__icon__graph {
+	display: inline-block;
+	margin-top: 10px;
+  margin-left: 38px;
+	padding-top: 0;
+	width: 26px;
+	height: 30px;
+	background-image: url('../public/graph1.png');
+	background-size: cover;
+	background-position: center;
+}
+
+.fnb-comp__icon__mytab {
+	display: inline-block;
+	margin-top: 10px;
+  margin-left: 40px;
+	padding-top: 0;
+	width: 26px;
+	height: 30px;
+	background-image: url('../public/mytab1.png');
+	background-size: cover;
+	background-position: center;
 }
